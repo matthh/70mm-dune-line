@@ -1,6 +1,6 @@
 # Architecture — 70mm Dune Line
 
-Last reviewed: 2026-11-24
+Last reviewed: 2026-12-01
 
 ## Purpose
 
@@ -76,7 +76,7 @@ app/page.tsx         (Server Component — runs at build time)
 | `app/globals.css` | All CSS; dark sand/olive/coral palette |
 | `scripts/scrape.mjs` | Data scraper; pagination, overrides, artwork caching |
 | `scripts/backfill-csv.mjs` | Dev utility; emits CSV of episodes needing data backfills |
-| `data/movies.json` | Committed data artifact; 474 total movies / 346 regular as of 2026-11-24 scrape |
+| `data/movies.json` | Committed data artifact; 497 total movies / 361 regular as of 2026-12-01 scrape |
 | `.github/workflows/refresh.yml` | Daily cron: runs scraper, commits changed JSON, triggers Vercel redeploy |
 | `next.config.ts` | `output: 'export'` — pure static, no server runtime |
 
@@ -122,6 +122,7 @@ None. This is a small, single-purpose app with no deprecated endpoints or remove
 - **`backfill.csv` `.gitignore`d** since the 2026-06-09 audit; `git rm --cached` was applied in the 2026-07-28 cycle. `scripts/backfill-csv.mjs` remains as a dev utility.
 - **npm dependencies.** Three vulnerabilities were fixed in the 2026-10-13 audit via `npm audit fix`. Next.js was further upgraded to 16.4.2 and sharp to 0.35.5 on 2026-10-21. GHSA-mfr8-8qww-v76h (moderate) patched 2026-11-17 by upgrading to next@16.4.6. `npm audit` reports zero vulnerabilities as of 2026-11-17.
 - **`at-row.clickable` hover/cursor styles invisible** — `.at-row` uses `display: contents`, so `background`, `cursor`, and box-model properties on it have no effect. The "clickable" visual affordance does not render. Open since 2026-06-09 audit.
+- **Dataset size as of 2026-12-01:** 497 total movies / 361 regular episodes. Growth rate ~3–4 episodes per month; no immediate bundle-size concern.
 
 ## Gotchas
 
