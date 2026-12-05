@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T21:26:51.697Z",
+  "scrapedAt": "2026-12-05T21:14:54.447Z",
   "source": "https://70mmwiki.com/api/movies",
   "total": 497,
   "movies": [
@@ -993,7 +993,7 @@
       "shirt_link": "https://vhsvillage.com/products/70mm-minus-zero-unisex-garment-dyed-t-shirt",
       "lastSynced": "2026-11-29T01:00:59.955Z",
       "lb_link_val": "godzilla-minus-zero",
-      "viewer_count": 61,
+      "viewer_count": 62,
       "monthTheme": {
         "id": 71,
         "theme_name": "Newvember Rain",
@@ -1005,7 +1005,7 @@
         "description": null,
         "created_at": "2026-10-25T14:05:43.000Z"
       },
-      "villager_count": 61,
+      "villager_count": 62,
       "sum": 14,
       "wikiArtConfirmed": true
     },
