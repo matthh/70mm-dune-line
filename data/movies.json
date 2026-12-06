@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-05T21:14:54.447Z",
+  "scrapedAt": "2026-12-06T21:11:31.983Z",
   "source": "https://70mmwiki.com/api/movies",
   "total": 497,
   "movies": [
@@ -138,7 +138,7 @@
       "shirt_link": null,
       "lastSynced": null,
       "lb_link_val": "tomorrow-never-dies",
-      "viewer_count": 34,
+      "viewer_count": 35,
       "monthTheme": {
         "id": 73,
         "theme_name": "For Your Eyes Only",
@@ -150,7 +150,7 @@
         "description": "A journey through the James Bond films on the fifth Mondays of 2027 and 2028.",
         "created_at": "2026-11-25T15:49:36.000Z"
       },
-      "villager_count": 34,
+      "villager_count": 35,
       "sum": null
     },
     {
@@ -188,7 +188,7 @@
       "shirt_link": null,
       "lastSynced": null,
       "lb_link_val": "licence-to-kill",
-      "viewer_count": 24,
+      "viewer_count": 26,
       "monthTheme": {
         "id": 73,
         "theme_name": "For Your Eyes Only",
@@ -200,7 +200,7 @@
         "description": "A journey through the James Bond films on the fifth Mondays of 2027 and 2028.",
         "created_at": "2026-11-25T15:49:36.000Z"
       },
-      "villager_count": 24,
+      "villager_count": 26,
       "sum": null
     },
     {
@@ -636,7 +636,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-29T01:00:59.955Z",
+      "lastSynced": "2026-12-06T01:00:59.910Z",
       "lb_link_val": "the-game",
       "viewer_count": 82,
       "monthTheme": {
@@ -736,9 +736,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-29T01:00:59.955Z",
+      "lastSynced": "2026-12-06T01:00:59.910Z",
       "lb_link_val": "scrooged",
-      "viewer_count": 52,
+      "viewer_count": 54,
       "monthTheme": {
         "id": 71,
         "theme_name": "Newvember Rain",
@@ -750,7 +750,7 @@
         "description": null,
         "created_at": "2026-10-25T14:05:43.000Z"
       },
-      "villager_count": 52,
+      "villager_count": 54,
       "sum": 11,
       "wikiArtConfirmed": true
     },
@@ -787,7 +787,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-29T01:00:59.955Z",
+      "lastSynced": "2026-12-06T01:00:59.910Z",
       "lb_link_val": "the-odyssey-2026",
       "viewer_count": 119,
       "monthTheme": {
@@ -838,9 +838,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-29T01:00:59.955Z",
+      "lastSynced": "2026-12-06T01:00:59.910Z",
       "lb_link_val": "interview-with-the-vampire",
-      "viewer_count": 67,
+      "viewer_count": 68,
       "monthTheme": {
         "id": 71,
         "theme_name": "Newvember Rain",
@@ -852,7 +852,7 @@
         "description": null,
         "created_at": "2026-10-25T14:05:43.000Z"
       },
-      "villager_count": 67,
+      "villager_count": 68,
       "sum": 8.5,
       "wikiArtConfirmed": true
     },
@@ -889,9 +889,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": "https://vhsvillage.com/products/70mm-friday-the-13th-2009-unisex-garment-dyed-t-shirt",
-      "lastSynced": "2026-11-29T01:00:59.955Z",
+      "lastSynced": "2026-12-06T01:00:59.910Z",
       "lb_link_val": "friday-the-13th-2009",
-      "viewer_count": 32,
+      "viewer_count": 33,
       "monthTheme": {
         "id": 74,
         "theme_name": "Journeys with Dale",
@@ -903,7 +903,7 @@
         "description": "The 70mm crew and producer Dale work their way through film franchises, starting with Jaws and continuing with Friday the 13th.",
         "created_at": "2026-11-25T20:34:34.000Z"
       },
-      "villager_count": 32,
+      "villager_count": 33,
       "sum": 7.5,
       "wikiArtConfirmed": true
     },
@@ -940,7 +940,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": "https://vhsvillage.com/products/70mm-friday-the-13th-jason-lives-unisex-garment-dyed-t-shirt",
-      "lastSynced": "2026-11-29T01:00:59.955Z",
+      "lastSynced": "2026-12-06T01:00:59.910Z",
       "lb_link_val": "jason-lives-friday-the-13th-part-vi",
       "viewer_count": 39,
       "monthTheme": {
@@ -991,7 +991,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": "https://vhsvillage.com/products/70mm-minus-zero-unisex-garment-dyed-t-shirt",
-      "lastSynced": "2026-11-29T01:00:59.955Z",
+      "lastSynced": "2026-12-06T01:00:59.910Z",
       "lb_link_val": "godzilla-minus-zero",
       "viewer_count": 62,
       "monthTheme": {
@@ -1978,9 +1978,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-10-31T01:01:02.135Z",
+      "lastSynced": "2026-12-06T01:00:59.910Z",
       "lb_link_val": "spider-man-brand-new-day",
-      "viewer_count": 67,
+      "viewer_count": 91,
       "monthTheme": {
         "id": 68,
         "theme_name": "Newgust",
@@ -1992,7 +1992,7 @@
         "description": "New releases for August 2026",
         "created_at": "2026-07-24T22:11:08.000Z"
       },
-      "villager_count": 67,
+      "villager_count": 91,
       "sum": null,
       "wikiArtConfirmed": true
     },
@@ -3449,7 +3449,7 @@
       "shirt_link": null,
       "lastSynced": null,
       "lb_link_val": "friday-the-13th-a-new-beginning",
-      "viewer_count": 39,
+      "viewer_count": 40,
       "monthTheme": {
         "id": 74,
         "theme_name": "Journeys with Dale",
@@ -3461,7 +3461,7 @@
         "description": "The 70mm crew and producer Dale work their way through film franchises, starting with Jaws and continuing with Friday the 13th.",
         "created_at": "2026-11-25T20:34:34.000Z"
       },
-      "villager_count": 39,
+      "villager_count": 40,
       "sum": null
     },
     {
