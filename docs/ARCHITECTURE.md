@@ -1,6 +1,6 @@
 # Architecture — 70mm Dune Line
 
-Last reviewed: 2026-12-01
+Last reviewed: 2026-12-08
 
 ## Purpose
 
