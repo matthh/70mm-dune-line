@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-12T06:27:43.275Z",
+  "scrapedAt": "2026-12-13T05:09:08.801Z",
   "source": "https://70mmwiki.com/api/movies",
   "total": 497,
   "movies": [
@@ -36,7 +36,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "no-time-to-die-2021",
       "viewer_count": 82,
       "monthTheme": {
@@ -86,7 +86,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "skyfall",
       "viewer_count": 92,
       "monthTheme": {
@@ -136,7 +136,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "tomorrow-never-dies",
       "viewer_count": 35,
       "monthTheme": {
@@ -186,7 +186,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "licence-to-kill",
       "viewer_count": 26,
       "monthTheme": {
@@ -236,7 +236,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "live-and-let-die",
       "viewer_count": 26,
       "monthTheme": {
@@ -286,7 +286,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "on-her-majestys-secret-service",
       "viewer_count": 29,
       "monthTheme": {
@@ -336,7 +336,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "from-russia-with-love",
       "viewer_count": 52,
       "monthTheme": {
@@ -386,9 +386,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "dr-no",
-      "viewer_count": 56,
+      "viewer_count": 57,
       "monthTheme": {
         "id": 73,
         "theme_name": "For Your Eyes Only",
@@ -400,7 +400,7 @@
         "description": "A journey through the James Bond films on the fifth Mondays of 2027 and 2028.",
         "created_at": "2026-11-25T15:49:36.000Z"
       },
-      "villager_count": 56,
+      "villager_count": 57,
       "sum": null
     },
     {
@@ -436,7 +436,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "the-incredible-hulk-1977",
       "viewer_count": 0,
       "monthTheme": {
@@ -486,7 +486,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "avengers-doomsday",
       "viewer_count": 0,
       "monthTheme": {
@@ -536,9 +536,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "the-avengers-2012",
-      "viewer_count": 113,
+      "viewer_count": 114,
       "monthTheme": {
         "id": 72,
         "theme_name": "The Real Actual MCU",
@@ -550,7 +550,7 @@
         "description": null,
         "created_at": "2026-11-25T15:32:28.000Z"
       },
-      "villager_count": 113,
+      "villager_count": 114,
       "sum": null
     },
     {
@@ -586,9 +586,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "iron-man-2008",
-      "viewer_count": 106,
+      "viewer_count": 107,
       "monthTheme": {
         "id": 72,
         "theme_name": "The Real Actual MCU",
@@ -600,7 +600,7 @@
         "description": null,
         "created_at": "2026-11-25T15:32:28.000Z"
       },
-      "villager_count": 106,
+      "villager_count": 107,
       "sum": null
     },
     {
@@ -636,9 +636,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-06T01:00:59.910Z",
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "the-game",
-      "viewer_count": 82,
+      "viewer_count": 83,
       "monthTheme": {
         "id": 66,
         "theme_name": "Sexual Michael Douglas",
@@ -650,7 +650,7 @@
         "description": "When a month has five weeks, the fifth week might be a Michael Douglas film (in honor of the long-lost potential Sexual Michael Douglas month). The theme concludes in 2026.",
         "created_at": "2026-05-29T17:07:16.000Z"
       },
-      "villager_count": 82,
+      "villager_count": 83,
       "sum": 13
     },
     {
@@ -736,7 +736,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-06T01:00:59.910Z",
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "scrooged",
       "viewer_count": 54,
       "monthTheme": {
@@ -787,9 +787,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-06T01:00:59.910Z",
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "the-odyssey-2026",
-      "viewer_count": 119,
+      "viewer_count": 120,
       "monthTheme": {
         "id": 71,
         "theme_name": "Newvember Rain",
@@ -801,7 +801,7 @@
         "description": null,
         "created_at": "2026-10-25T14:05:43.000Z"
       },
-      "villager_count": 119,
+      "villager_count": 120,
       "sum": 13,
       "wikiArtConfirmed": true
     },
@@ -838,7 +838,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-06T01:00:59.910Z",
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "interview-with-the-vampire",
       "viewer_count": 68,
       "monthTheme": {
@@ -889,7 +889,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": "https://vhsvillage.com/products/70mm-friday-the-13th-2009-unisex-garment-dyed-t-shirt",
-      "lastSynced": "2026-12-06T01:00:59.910Z",
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "friday-the-13th-2009",
       "viewer_count": 33,
       "monthTheme": {
@@ -940,7 +940,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": "https://vhsvillage.com/products/70mm-friday-the-13th-jason-lives-unisex-garment-dyed-t-shirt",
-      "lastSynced": "2026-12-06T01:00:59.910Z",
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "jason-lives-friday-the-13th-part-vi",
       "viewer_count": 39,
       "monthTheme": {
@@ -1683,9 +1683,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-07T01:01:01.245Z",
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "disclosure",
-      "viewer_count": 14,
+      "viewer_count": 15,
       "monthTheme": {
         "id": 68,
         "theme_name": "Newgust",
@@ -1697,7 +1697,7 @@
         "description": "New releases for August 2026",
         "created_at": "2026-07-24T22:11:08.000Z"
       },
-      "villager_count": 14,
+      "villager_count": 15,
       "sum": 8,
       "wikiArtConfirmed": true
     },
@@ -1784,9 +1784,9 @@
       "host_pick": "slim",
       "affiliate_link": null,
       "shirt_link": "https://vhsvillage.com/products/70mm-camp-miasma-garment-dyed-t-shirt",
-      "lastSynced": "2026-11-07T01:01:01.245Z",
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "teenage-sex-and-death-at-camp-miasma",
-      "viewer_count": 61,
+      "viewer_count": 76,
       "monthTheme": {
         "id": 68,
         "theme_name": "Newgust",
@@ -1798,7 +1798,7 @@
         "description": "New releases for August 2026",
         "created_at": "2026-07-24T22:11:08.000Z"
       },
-      "villager_count": 61,
+      "villager_count": 76,
       "sum": 7,
       "wikiArtConfirmed": true
     },
@@ -1876,9 +1876,9 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-07T01:01:01.245Z",
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "blue-heron",
-      "viewer_count": 28,
+      "viewer_count": 38,
       "monthTheme": {
         "id": 68,
         "theme_name": "Newgust",
@@ -1890,7 +1890,7 @@
         "description": "New releases for August 2026",
         "created_at": "2026-07-24T22:11:08.000Z"
       },
-      "villager_count": 28,
+      "villager_count": 38,
       "sum": 14,
       "wikiArtConfirmed": true
     },
@@ -1927,9 +1927,9 @@
       "host_pick": "danny",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-07T01:01:01.245Z",
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "the-bride-2026",
-      "viewer_count": 48,
+      "viewer_count": 59,
       "monthTheme": {
         "id": 68,
         "theme_name": "Newgust",
@@ -1941,7 +1941,7 @@
         "description": "New releases for August 2026",
         "created_at": "2026-07-24T22:11:08.000Z"
       },
-      "villager_count": 48,
+      "villager_count": 59,
       "sum": 9.5,
       "wikiArtConfirmed": true
     },
@@ -2029,9 +2029,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": "https://vhsvillage.com/products/obsessed-shirt",
-      "lastSynced": "2026-11-07T01:01:01.245Z",
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "obsession-2025",
-      "viewer_count": 77,
+      "viewer_count": 101,
       "monthTheme": {
         "id": 68,
         "theme_name": "Newgust",
@@ -2043,7 +2043,7 @@
         "description": "New releases for August 2026",
         "created_at": "2026-07-24T22:11:08.000Z"
       },
-      "villager_count": 77,
+      "villager_count": 101,
       "sum": 12,
       "wikiArtConfirmed": true
     },
@@ -3447,7 +3447,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": null,
+      "lastSynced": "2026-12-13T01:00:58.359Z",
       "lb_link_val": "friday-the-13th-a-new-beginning",
       "viewer_count": 40,
       "monthTheme": {
