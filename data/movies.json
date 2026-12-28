@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-26T17:59:29.268Z",
+  "scrapedAt": "2026-12-28T23:18:09.240Z",
   "source": "https://70mmwiki.com/api/movies",
   "total": 497,
   "movies": [
@@ -36,7 +36,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "no-time-to-die-2021",
       "viewer_count": 82,
       "monthTheme": {
@@ -86,7 +86,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "skyfall",
       "viewer_count": 92,
       "monthTheme": {
@@ -136,7 +136,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "tomorrow-never-dies",
       "viewer_count": 35,
       "monthTheme": {
@@ -186,7 +186,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "licence-to-kill",
       "viewer_count": 26,
       "monthTheme": {
@@ -236,7 +236,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "live-and-let-die",
       "viewer_count": 26,
       "monthTheme": {
@@ -286,7 +286,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "on-her-majestys-secret-service",
       "viewer_count": 29,
       "monthTheme": {
@@ -336,7 +336,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "from-russia-with-love",
       "viewer_count": 52,
       "monthTheme": {
@@ -386,7 +386,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "dr-no",
       "viewer_count": 57,
       "monthTheme": {
@@ -436,7 +436,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "the-incredible-hulk-1977",
       "viewer_count": 0,
       "monthTheme": {
@@ -451,7 +451,8 @@
         "created_at": "2026-11-25T15:32:28.000Z"
       },
       "villager_count": 0,
-      "sum": null
+      "sum": null,
+      "wikiArtConfirmed": true
     },
     {
       "id": 483,
@@ -486,9 +487,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "avengers-doomsday",
-      "viewer_count": 36,
+      "viewer_count": 64,
       "monthTheme": {
         "id": 72,
         "theme_name": "The Real Actual MCU",
@@ -500,8 +501,9 @@
         "description": null,
         "created_at": "2026-11-25T15:32:28.000Z"
       },
-      "villager_count": 36,
-      "sum": null
+      "villager_count": 64,
+      "sum": null,
+      "wikiArtConfirmed": true
     },
     {
       "id": 482,
@@ -536,7 +538,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "the-avengers-2012",
       "viewer_count": 114,
       "monthTheme": {
@@ -551,7 +553,8 @@
         "created_at": "2026-11-25T15:32:28.000Z"
       },
       "villager_count": 114,
-      "sum": null
+      "sum": null,
+      "wikiArtConfirmed": true
     },
     {
       "id": 481,
@@ -586,9 +589,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "iron-man-2008",
-      "viewer_count": 107,
+      "viewer_count": 108,
       "monthTheme": {
         "id": 72,
         "theme_name": "The Real Actual MCU",
@@ -600,8 +603,9 @@
         "description": null,
         "created_at": "2026-11-25T15:32:28.000Z"
       },
-      "villager_count": 107,
-      "sum": null
+      "villager_count": 108,
+      "sum": null,
+      "wikiArtConfirmed": true
     },
     {
       "id": 474,
@@ -636,7 +640,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-12-20T01:00:57.936Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "the-game",
       "viewer_count": 83,
       "monthTheme": {
@@ -651,7 +655,8 @@
         "created_at": "2026-05-29T17:07:16.000Z"
       },
       "villager_count": 83,
-      "sum": 13
+      "sum": 13,
+      "wikiArtConfirmed": true
     },
     {
       "id": 496,
@@ -701,7 +706,8 @@
         "created_at": "2026-11-25T20:38:56.000Z"
       },
       "villager_count": 0,
-      "sum": null
+      "sum": null,
+      "wikiArtConfirmed": true
     },
     {
       "id": 480,
@@ -1047,7 +1053,8 @@
       "viewer_count": 0,
       "monthTheme": null,
       "villager_count": 0,
-      "sum": null
+      "sum": null,
+      "wikiArtConfirmed": true
     },
     {
       "id": 469,
@@ -1184,7 +1191,7 @@
       "host_pick": "Vote",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "they-live",
       "viewer_count": 87,
       "monthTheme": {
@@ -1235,7 +1242,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-24T14:18:57.135Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "inception",
       "viewer_count": 116,
       "monthTheme": null,
@@ -1327,7 +1334,7 @@
       "host_pick": "slim",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "nope",
       "viewer_count": 119,
       "monthTheme": {
@@ -1378,7 +1385,7 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "the-x-files",
       "viewer_count": 23,
       "monthTheme": {
@@ -1429,7 +1436,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "batman-robin",
       "viewer_count": 79,
       "monthTheme": {
@@ -1480,7 +1487,7 @@
       "host_pick": "slim",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "starship-troopers",
       "viewer_count": 75,
       "monthTheme": {
@@ -1546,7 +1553,8 @@
         "created_at": "2026-11-25T20:38:56.000Z"
       },
       "villager_count": 0,
-      "sum": null
+      "sum": null,
+      "wikiArtConfirmed": true
     },
     {
       "id": 462,
@@ -1581,7 +1589,7 @@
       "host_pick": "danny",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "good-will-hunting",
       "viewer_count": 99,
       "monthTheme": {
@@ -1632,9 +1640,9 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "la-confidential",
-      "viewer_count": 74,
+      "viewer_count": 75,
       "monthTheme": {
         "id": 69,
         "theme_name": "70mm '97",
@@ -1646,7 +1654,7 @@
         "description": "Films released in 1997",
         "created_at": "2026-09-01T17:51:22.000Z"
       },
-      "villager_count": 74,
+      "villager_count": 75,
       "sum": 13,
       "wikiArtConfirmed": true
     },
@@ -1749,7 +1757,8 @@
         "created_at": "2026-11-25T20:38:56.000Z"
       },
       "villager_count": 0,
-      "sum": null
+      "sum": null,
+      "wikiArtConfirmed": true
     },
     {
       "id": 457,
@@ -1835,7 +1844,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-24T14:18:56.179Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "a-knights-tale",
       "viewer_count": 61,
       "monthTheme": null,
@@ -2284,7 +2293,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "the-replacements",
       "viewer_count": 25,
       "monthTheme": null,
@@ -2325,7 +2334,7 @@
       "host_pick": "danny",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "the-american-president",
       "viewer_count": 32,
       "monthTheme": {
@@ -2376,7 +2385,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "the-lion-king",
       "viewer_count": 117,
       "monthTheme": {
@@ -2427,9 +2436,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "ratatouille",
-      "viewer_count": 110,
+      "viewer_count": 111,
       "monthTheme": {
         "id": 65,
         "theme_name": "June March Madness",
@@ -2441,7 +2450,7 @@
         "description": null,
         "created_at": "2026-05-21T03:12:56.000Z"
       },
-      "villager_count": 110,
+      "villager_count": 111,
       "sum": 10,
       "wikiArtConfirmed": true
     },
@@ -2478,7 +2487,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "mulan",
       "viewer_count": 89,
       "monthTheme": {
@@ -2529,7 +2538,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "the-incredibles",
       "viewer_count": 110,
       "monthTheme": {
@@ -2585,7 +2594,8 @@
       "viewer_count": 0,
       "monthTheme": null,
       "villager_count": 0,
-      "sum": null
+      "sum": null,
+      "wikiArtConfirmed": true
     },
     {
       "id": 443,
@@ -2620,9 +2630,9 @@
       "host_pick": "slim",
       "affiliate_link": null,
       "shirt_link": "https://vhsvillage.com/products/70mm-gangs-of-ny-unisex-garment-dyed-t-shirt",
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "gangs-of-new-york-2002",
-      "viewer_count": 67,
+      "viewer_count": 69,
       "monthTheme": {
         "id": 64,
         "theme_name": "Daniel May Lewis",
@@ -2634,7 +2644,7 @@
         "description": null,
         "created_at": "2026-04-29T20:52:15.000Z"
       },
-      "villager_count": 67,
+      "villager_count": 69,
       "sum": 8,
       "wikiArtConfirmed": true
     },
@@ -2671,9 +2681,9 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "phantom-thread",
-      "viewer_count": 99,
+      "viewer_count": 100,
       "monthTheme": {
         "id": 64,
         "theme_name": "Daniel May Lewis",
@@ -2685,7 +2695,7 @@
         "description": null,
         "created_at": "2026-04-29T20:52:15.000Z"
       },
-      "villager_count": 99,
+      "villager_count": 100,
       "sum": 14,
       "wikiArtConfirmed": true
     },
@@ -2722,7 +2732,7 @@
       "host_pick": "danny",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "lincoln",
       "viewer_count": 64,
       "monthTheme": {
@@ -2773,9 +2783,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "there-will-be-blood",
-      "viewer_count": 111,
+      "viewer_count": 112,
       "monthTheme": {
         "id": 64,
         "theme_name": "Daniel May Lewis",
@@ -2787,7 +2797,7 @@
         "description": null,
         "created_at": "2026-04-29T20:52:15.000Z"
       },
-      "villager_count": 111,
+      "villager_count": 112,
       "sum": 15,
       "wikiArtConfirmed": true
     },
@@ -2865,7 +2875,7 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "the-nice-guys",
       "viewer_count": 107,
       "monthTheme": {
@@ -2916,7 +2926,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "12-angry-men",
       "viewer_count": 104,
       "monthTheme": null,
@@ -2957,7 +2967,7 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "28Gs",
       "viewer_count": 52,
       "monthTheme": {
@@ -3059,7 +3069,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": "1TGW",
       "viewer_count": 45,
       "monthTheme": null,
@@ -3462,7 +3472,8 @@
         "created_at": "2026-11-25T20:34:34.000Z"
       },
       "villager_count": 40,
-      "sum": null
+      "sum": null,
+      "wikiArtConfirmed": true
     },
     {
       "id": 418,
@@ -5876,7 +5887,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 124,
       "monthTheme": null,
@@ -16073,7 +16084,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 113,
       "monthTheme": {
@@ -16165,7 +16176,7 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 35,
       "monthTheme": {
@@ -16257,7 +16268,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 93,
       "monthTheme": {
@@ -16308,7 +16319,7 @@
       "host_pick": "bex",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 78,
       "monthTheme": {
@@ -16359,7 +16370,7 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 76,
       "monthTheme": {
@@ -16410,7 +16421,7 @@
       "host_pick": "slim",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 94,
       "monthTheme": {
@@ -16502,7 +16513,7 @@
       "host_pick": "danny",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 48,
       "monthTheme": {
@@ -16553,7 +16564,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 120,
       "monthTheme": null,
@@ -16675,7 +16686,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 73,
       "monthTheme": {
@@ -16726,7 +16737,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 130,
       "monthTheme": {
@@ -16818,7 +16829,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 113,
       "monthTheme": {
@@ -16869,7 +16880,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 128,
       "monthTheme": {
@@ -16971,7 +16982,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 118,
       "monthTheme": {
@@ -17022,7 +17033,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 77,
       "monthTheme": null,
@@ -17104,7 +17115,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 67,
       "monthTheme": null,
@@ -17186,9 +17197,9 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
-      "viewer_count": 64,
+      "viewer_count": 65,
       "monthTheme": {
         "id": 14,
         "theme_name": "No Theme",
@@ -17200,7 +17211,7 @@
         "description": null,
         "created_at": "2025-03-05T05:13:01.097Z"
       },
-      "villager_count": 64,
+      "villager_count": 65,
       "sum": 11.5,
       "wikiArtConfirmed": true
     },
@@ -17288,7 +17299,7 @@
       "host_pick": "slim",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 72,
       "monthTheme": {
@@ -17339,7 +17350,7 @@
       "host_pick": "danny",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 95,
       "monthTheme": {
@@ -17431,7 +17442,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 125,
       "monthTheme": {
@@ -17522,7 +17533,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 72,
       "monthTheme": null,
@@ -17604,7 +17615,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 117,
       "monthTheme": null,
@@ -17645,7 +17656,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 120,
       "monthTheme": null,
@@ -17727,7 +17738,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 124,
       "monthTheme": null,
@@ -17809,9 +17820,9 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
-      "viewer_count": 89,
+      "viewer_count": 92,
       "monthTheme": {
         "id": 12,
         "theme_name": "Fall Vibes",
@@ -17823,7 +17834,7 @@
         "description": null,
         "created_at": "2025-03-05T05:13:01.020Z"
       },
-      "villager_count": 89,
+      "villager_count": 92,
       "sum": 12,
       "wikiArtConfirmed": true
     },
@@ -17860,7 +17871,7 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 48,
       "monthTheme": {
@@ -17952,7 +17963,7 @@
       "host_pick": "slim",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 94,
       "monthTheme": {
@@ -18003,7 +18014,7 @@
       "host_pick": "danny",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 79,
       "monthTheme": {
@@ -18095,11 +18106,11 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
-      "viewer_count": 134,
+      "viewer_count": 135,
       "monthTheme": null,
-      "villager_count": 134,
+      "villager_count": 135,
       "sum": 10.5,
       "wikiArtConfirmed": true
     },
@@ -18177,7 +18188,7 @@
       "host_pick": "vote",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 73,
       "monthTheme": {
@@ -18361,9 +18372,9 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
-      "viewer_count": 76,
+      "viewer_count": 77,
       "monthTheme": {
         "id": 11,
         "theme_name": "Halloweenies",
@@ -18375,7 +18386,7 @@
         "description": null,
         "created_at": "2025-03-05T05:13:00.979Z"
       },
-      "villager_count": 76,
+      "villager_count": 77,
       "sum": 10.5,
       "wikiArtConfirmed": true
     },
@@ -18412,7 +18423,7 @@
       "host_pick": "slim",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 68,
       "monthTheme": {
@@ -18504,7 +18515,7 @@
       "host_pick": "danny",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 85,
       "monthTheme": {
@@ -18596,7 +18607,7 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 53,
       "monthTheme": {
@@ -18698,7 +18709,7 @@
       "host_pick": "slim",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-22T01:00:59.758Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 66,
       "monthTheme": {
@@ -18882,7 +18893,7 @@
       "host_pick": "proto",
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-15T01:01:02.324Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 68,
       "monthTheme": {
@@ -21067,7 +21078,7 @@
       "host_pick": null,
       "affiliate_link": null,
       "shirt_link": null,
-      "lastSynced": "2026-11-15T01:01:02.324Z",
+      "lastSynced": "2026-12-27T01:00:55.952Z",
       "lb_link_val": null,
       "viewer_count": 19,
       "monthTheme": null,
